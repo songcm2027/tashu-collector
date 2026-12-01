@@ -1,88 +1,88 @@
 {
-  "updated": "2026-11-30 01:51 UTC",
-  "snapshot": "2026-11-30 05:15:53",
+  "updated": "2026-12-01 09:16 UTC",
+  "snapshot": "2026-12-01 10:37:26",
   "daytype": "weekday",
   "stations": 1378,
-  "available": 3050,
-  "empty": 609,
-  "empty_pct": 44.2,
-  "to_add": 201,
+  "available": 2867,
+  "empty": 702,
+  "empty_pct": 50.9,
+  "to_add": 659,
   "short": [
     {
-      "name": "자양동 우송대건너편",
-      "have": 2,
+      "name": "구성동 카이스트 다솜관",
+      "have": 0,
+      "target": 8
+    },
+    {
+      "name": "가정동 대덕중학교 (임시)",
+      "have": 0,
       "target": 6
     },
     {
-      "name": "도마동 호반써밋(1104동)",
+      "name": "어은동 유성구청",
       "have": 0,
-      "target": 3
+      "target": 6
     },
     {
-      "name": "탄방동 한가람아파트",
+      "name": "어은동 어은치안센터 입구",
       "have": 0,
-      "target": 2
+      "target": 4
     },
     {
-      "name": "원신흥동 갑천1블럭 트리플시티 힐스테이트",
-      "have": 1,
-      "target": 3
+      "name": "태평동 삼부새롬아파트 101동앞",
+      "have": 0,
+      "target": 4
     },
     {
-      "name": "전민동 행정복지센터 건너편",
+      "name": "어은동 카이스트 학사식당",
       "have": 0,
-      "target": 2
-    },
-    {
-      "name": "가양동 다솜요양병원",
-      "have": 0,
-      "target": 2
+      "target": 4
     }
   ],
   "surplus": [
     {
-      "name": "궁동 유성문화원",
-      "have": 33,
+      "name": "궁동 충남대학교 학생회관",
+      "have": 87,
+      "target": 6
+    },
+    {
+      "name": "구성동 카이스트 창의학습관",
+      "have": 69,
       "target": 2
     },
     {
-      "name": "구성동 카이스트 다솜관",
-      "have": 31,
+      "name": "둔산동 정부청사 입구(남문)",
+      "have": 82,
+      "target": 15
+    },
+    {
+      "name": "구성동 카이스트 정보전자동 (1410)",
+      "have": 68,
+      "target": 2
+    },
+    {
+      "name": "오정동 국민연금공단 북대전지사 정류장",
+      "have": 27,
       "target": 1
     },
     {
-      "name": "오정동 통매바위어린이공원",
-      "have": 22,
-      "target": 0
-    },
-    {
-      "name": "태평동 쌍용예가",
-      "have": 23,
-      "target": 2
-    },
-    {
-      "name": "궁동 충남대학교 입구 버스정류장(황금상회)",
-      "have": 21,
+      "name": "오정동 노촌어린이공원",
+      "have": 24,
       "target": 1
-    },
-    {
-      "name": "어은동 어은치안센터 입구",
-      "have": 22,
-      "target": 2
     }
   ],
   "route": {
-    "stops": 18,
-    "km": 37.5,
-    "delivered": 33,
-    "needed": 33
+    "stops": 19,
+    "km": 26.2,
+    "delivered": 60,
+    "needed": 60
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1012,
+      "bikes": 1006,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -106,14 +106,14 @@
         }
       ],
       "map": "route_05.html",
-      "km": 39.4,
-      "stops": 24
+      "km": 41.0,
+      "stops": 26
     },
     {
       "time": "10:00",
       "until": "14:00",
       "label": "midday reset",
-      "bikes": 1355,
+      "bikes": 1356,
       "fill": [
         {
           "name": "어은동 한빛아파트(126동 건너편)",
@@ -137,8 +137,8 @@
         }
       ],
       "map": "route_10.html",
-      "km": 39.9,
-      "stops": 31
+      "km": 39.0,
+      "stops": 30
     },
     {
       "time": "14:00",
