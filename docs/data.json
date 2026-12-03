@@ -1,81 +1,81 @@
 {
-  "updated": "2026-12-02 16:00 UTC",
-  "snapshot": "2026-12-02 10:52:24",
+  "updated": "2026-12-03 20:29 UTC",
+  "snapshot": "2026-12-03 15:47:16",
   "daytype": "weekday",
   "stations": 1376,
-  "available": 2803,
-  "empty": 689,
-  "empty_pct": 50.1,
-  "to_add": 672,
+  "available": 2680,
+  "empty": 610,
+  "empty_pct": 44.3,
+  "to_add": 904,
   "short": [
     {
-      "name": "도룡동 도룡스포츠센터 (임시)",
+      "name": "문화동 문화육교 삼거리 아래",
       "have": 0,
-      "target": 8
+      "target": 12
     },
     {
-      "name": "구성동 카이스트 다솜관",
-      "have": 1,
-      "target": 8
+      "name": "둔산동 타임월드",
+      "have": 0,
+      "target": 7
     },
     {
-      "name": "어은동 유성구청",
-      "have": 1,
+      "name": "중촌동 115-5번지(대전천서로)",
+      "have": 0,
       "target": 6
     },
     {
-      "name": "가정동 스타빌플러스 (임시)",
+      "name": "홍도동 새마을금고 본점 건너편",
+      "have": 0,
+      "target": 6
+    },
+    {
+      "name": "죽동 노브랜드",
+      "have": 0,
+      "target": 6
+    },
+    {
+      "name": "어은동 한빛아파트(126동 건너편)",
       "have": 1,
-      "target": 5
-    },
-    {
-      "name": "어은동 카이스트 학사식당",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "전민동 엑스포아파트 5단지 상가",
-      "have": 0,
-      "target": 4
+      "target": 6
     }
   ],
   "surplus": [
     {
-      "name": "궁동 충남대학교 학생회관",
-      "have": 82,
-      "target": 6
-    },
-    {
       "name": "구성동 카이스트 정보전자동 (1410)",
-      "have": 65,
-      "target": 2
+      "have": 62,
+      "target": 9
     },
     {
-      "name": "둔산동 정부청사 입구(남문)",
-      "have": 72,
-      "target": 14
-    },
-    {
-      "name": "구성동 카이스트 창의학습관",
-      "have": 34,
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 29,
       "target": 3
     },
     {
-      "name": "문지동 싸이언스빌3가 대덕벤처협동화단지",
+      "name": "오정동 통매바위어린이공원",
       "have": 27,
-      "target": 0
+      "target": 1
     },
     {
-      "name": "구성동 카이스트 오리연못",
+      "name": "구성동 카이스트 창의학습관",
       "have": 31,
-      "target": 5
+      "target": 10
+    },
+    {
+      "name": "중촌동 중촌초등학교 건너편",
+      "have": 21,
+      "target": 2
+    },
+    {
+      "name": "지족동 노은역 1번출구",
+      "have": 21,
+      "target": 2
     }
   ],
   "route": {
-    "stops": 20,
-    "km": 25.7,
-    "delivered": 62,
-    "needed": 62
+    "stops": 22,
+    "km": 26.8,
+    "delivered": 81,
+    "needed": 81
   },
   "schedule": [
     {
@@ -137,14 +137,14 @@
         }
       ],
       "map": "route_10.html",
-      "km": 46.3,
+      "km": 42.5,
       "stops": 31
     },
     {
       "time": "14:00",
       "until": "24:00",
       "label": "before evening peak",
-      "bikes": 1862,
+      "bikes": 1864,
       "fill": [
         {
           "name": "부사동 한화이글스파크",
@@ -168,7 +168,7 @@
         }
       ],
       "map": "route_14.html",
-      "km": 84.1,
+      "km": 83.9,
       "stops": 37
     }
   ]
