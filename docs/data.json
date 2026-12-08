@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-07 01:47 UTC",
-  "snapshot": "2026-12-07 05:14:02",
+  "updated": "2026-12-08 06:44 UTC",
+  "snapshot": "2026-12-08 10:43:54",
   "daytype": "weekday",
   "stations": 1376,
-  "available": 3022,
-  "empty": 556,
-  "empty_pct": 40.4,
-  "to_add": 199,
+  "available": 2936,
+  "empty": 692,
+  "empty_pct": 50.3,
+  "to_add": 680,
   "short": [
     {
-      "name": "가정동 국립중앙과학관입구 (임시)",
-      "have": 2,
-      "target": 7
+      "name": "구성동 카이스트 다솜관",
+      "have": 0,
+      "target": 8
     },
     {
-      "name": "자양동 우송대건너편",
-      "have": 1,
-      "target": 6
-    },
-    {
-      "name": "도룡동 도룡스포츠센터 (임시)",
+      "name": "태평동 유등마을(112동)",
       "have": 0,
       "target": 4
     },
     {
-      "name": "태평동 버드내1단지아파트 입구",
+      "name": "봉명동 유성온천역 4번출구",
       "have": 0,
-      "target": 2
+      "target": 4
     },
     {
-      "name": "삼성동 한밭자이 정류장(104동)",
+      "name": "오류동 서대전역",
       "have": 0,
-      "target": 2
+      "target": 4
     },
     {
-      "name": "봉명동 유성온천역 6번출구",
+      "name": "어은동 어은치안센터 입구",
       "have": 0,
-      "target": 2
+      "target": 4
+    },
+    {
+      "name": "장대동 어울림주간보호센터",
+      "have": 0,
+      "target": 4
     }
   ],
   "surplus": [
     {
-      "name": "용문동 롯데백화점 뒤 우정어린이공원",
-      "have": 34,
-      "target": 2
-    },
-    {
-      "name": "월평1동 공영주차장 입구",
-      "have": 26,
-      "target": 2
-    },
-    {
-      "name": "태평동 삼부프라자",
-      "have": 22,
-      "target": 2
-    },
-    {
-      "name": "봉명동 스카이뷰로드오피스텔 건너편",
-      "have": 21,
-      "target": 2
-    },
-    {
-      "name": "중촌동 중촌초등학교 건너편",
-      "have": 19,
-      "target": 1
-    },
-    {
-      "name": "둔산동 샘머리아파트(209동)",
-      "have": 23,
+      "name": "궁동 충남대학교 학생회관",
+      "have": 59,
       "target": 5
+    },
+    {
+      "name": "구성동 카이스트 정보전자동 (1410)",
+      "have": 52,
+      "target": 2
+    },
+    {
+      "name": "둔산동 정부청사 입구(남문)",
+      "have": 60,
+      "target": 14
+    },
+    {
+      "name": "구성동 카이스트 창의학습관",
+      "have": 49,
+      "target": 3
+    },
+    {
+      "name": "구성동 카이스트 오리연못",
+      "have": 34,
+      "target": 5
+    },
+    {
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 28,
+      "target": 2
     }
   ],
   "route": {
-    "stops": 18,
-    "km": 30.2,
-    "delivered": 38,
-    "needed": 38
+    "stops": 20,
+    "km": 21.2,
+    "delivered": 58,
+    "needed": 58
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1016,
+      "bikes": 1015,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -106,8 +106,8 @@
         }
       ],
       "map": "route_05.html",
-      "km": 40.6,
-      "stops": 26
+      "km": 38.8,
+      "stops": 25
     },
     {
       "time": "10:00",
@@ -168,8 +168,8 @@
         }
       ],
       "map": "route_14.html",
-      "km": 83.1,
-      "stops": 34
+      "km": 80.4,
+      "stops": 36
     }
   ]
 }
