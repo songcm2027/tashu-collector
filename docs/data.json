@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-08 06:44 UTC",
-  "snapshot": "2026-12-08 10:43:54",
+  "updated": "2026-12-09 04:35 UTC",
+  "snapshot": "2026-12-09 12:36:11",
   "daytype": "weekday",
   "stations": 1376,
-  "available": 2936,
-  "empty": 692,
-  "empty_pct": 50.3,
-  "to_add": 680,
+  "available": 2880,
+  "empty": 624,
+  "empty_pct": 45.3,
+  "to_add": 725,
   "short": [
     {
-      "name": "구성동 카이스트 다솜관",
+      "name": "어은동 카이스트 학사식당",
       "have": 0,
-      "target": 8
-    },
-    {
-      "name": "태평동 유등마을(112동)",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "봉명동 유성온천역 4번출구",
-      "have": 0,
-      "target": 4
+      "target": 7
     },
     {
       "name": "오류동 서대전역",
       "have": 0,
-      "target": 4
+      "target": 5
     },
     {
-      "name": "어은동 어은치안센터 입구",
+      "name": "도룡동 무역전시관입구(미래에너지움 앞)",
       "have": 0,
       "target": 4
     },
     {
-      "name": "장대동 어울림주간보호센터",
+      "name": "삼성동 한밭중 네거리",
+      "have": 2,
+      "target": 6
+    },
+    {
+      "name": "둔산동 오페라웨딩홀 건너편",
+      "have": 0,
+      "target": 4
+    },
+    {
+      "name": "둔산동 농협 둔산중앙지점",
       "have": 0,
       "target": 4
     }
   ],
   "surplus": [
     {
-      "name": "궁동 충남대학교 학생회관",
-      "have": 59,
-      "target": 5
-    },
-    {
-      "name": "구성동 카이스트 정보전자동 (1410)",
-      "have": 52,
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 33,
       "target": 2
     },
     {
       "name": "둔산동 정부청사 입구(남문)",
-      "have": 60,
-      "target": 14
+      "have": 35,
+      "target": 8
     },
     {
-      "name": "구성동 카이스트 창의학습관",
-      "have": 49,
-      "target": 3
-    },
-    {
-      "name": "구성동 카이스트 오리연못",
-      "have": 34,
+      "name": "궁동 다솔아파트 입구",
+      "have": 32,
       "target": 5
     },
     {
-      "name": "용문동 롯데백화점 뒤 우정어린이공원",
-      "have": 28,
+      "name": "구성동 카이스트 창의학습관",
+      "have": 33,
+      "target": 9
+    },
+    {
+      "name": "궁동 온천교(충남대학교 방면)",
+      "have": 24,
+      "target": 5
+    },
+    {
+      "name": "중리동 한남대학교 후문",
+      "have": 21,
       "target": 2
     }
   ],
   "route": {
     "stops": 20,
-    "km": 21.2,
+    "km": 23.8,
     "delivered": 58,
     "needed": 58
   },
@@ -113,7 +113,7 @@
       "time": "10:00",
       "until": "14:00",
       "label": "midday reset",
-      "bikes": 1357,
+      "bikes": 1349,
       "fill": [
         {
           "name": "어은동 한빛아파트(126동 건너편)",
@@ -137,8 +137,8 @@
         }
       ],
       "map": "route_10.html",
-      "km": 50.0,
-      "stops": 31
+      "km": 42.6,
+      "stops": 30
     },
     {
       "time": "14:00",
