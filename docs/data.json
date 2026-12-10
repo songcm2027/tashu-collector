@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-09 04:35 UTC",
-  "snapshot": "2026-12-09 12:36:11",
+  "updated": "2026-12-10 08:46 UTC",
+  "snapshot": "2026-12-10 05:24:17",
   "daytype": "weekday",
   "stations": 1376,
-  "available": 2880,
-  "empty": 624,
-  "empty_pct": 45.3,
-  "to_add": 725,
+  "available": 2842,
+  "empty": 645,
+  "empty_pct": 46.9,
+  "to_add": 257,
   "short": [
     {
-      "name": "어은동 카이스트 학사식당",
+      "name": "가정동 국립중앙과학관입구 (임시)",
       "have": 0,
-      "target": 7
-    },
-    {
-      "name": "오류동 서대전역",
-      "have": 0,
-      "target": 5
-    },
-    {
-      "name": "도룡동 무역전시관입구(미래에너지움 앞)",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "삼성동 한밭중 네거리",
-      "have": 2,
       "target": 6
     },
     {
-      "name": "둔산동 오페라웨딩홀 건너편",
+      "name": "자양동 우송대건너편",
+      "have": 1,
+      "target": 6
+    },
+    {
+      "name": "만년동 평송청소년문화센터",
       "have": 0,
+      "target": 3
+    },
+    {
+      "name": "원신흥동 갑천1블럭 트리플시티 힐스테이트",
+      "have": 0,
+      "target": 3
+    },
+    {
+      "name": "도룡동 도룡스포츠센터 (임시)",
+      "have": 1,
       "target": 4
     },
     {
-      "name": "둔산동 농협 둔산중앙지점",
+      "name": "탄방동 한가람아파트",
       "have": 0,
-      "target": 4
+      "target": 2
     }
   ],
   "surplus": [
     {
       "name": "용문동 롯데백화점 뒤 우정어린이공원",
-      "have": 33,
+      "have": 37,
       "target": 2
     },
     {
-      "name": "둔산동 정부청사 입구(남문)",
-      "have": 35,
-      "target": 8
+      "name": "어은동 한빛아파트(126동 건너편)",
+      "have": 32,
+      "target": 2
     },
     {
       "name": "궁동 다솔아파트 입구",
-      "have": 32,
-      "target": 5
-    },
-    {
-      "name": "구성동 카이스트 창의학습관",
       "have": 33,
-      "target": 9
+      "target": 4
     },
     {
-      "name": "궁동 온천교(충남대학교 방면)",
-      "have": 24,
-      "target": 5
-    },
-    {
-      "name": "중리동 한남대학교 후문",
-      "have": 21,
+      "name": "태평동 유등마을(112동)",
+      "have": 26,
       "target": 2
+    },
+    {
+      "name": "서구 만년동 10(만년고 뒤편)",
+      "have": 25,
+      "target": 1
+    },
+    {
+      "name": "둔산동 샘머리아파트(209동)",
+      "have": 26,
+      "target": 5
     }
   ],
   "route": {
-    "stops": 20,
-    "km": 23.8,
-    "delivered": 58,
-    "needed": 58
+    "stops": 18,
+    "km": 36.3,
+    "delivered": 40,
+    "needed": 40
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1015,
+      "bikes": 1013,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -106,8 +106,8 @@
         }
       ],
       "map": "route_05.html",
-      "km": 38.8,
-      "stops": 25
+      "km": 40.3,
+      "stops": 26
     },
     {
       "time": "10:00",
@@ -137,7 +137,7 @@
         }
       ],
       "map": "route_10.html",
-      "km": 42.6,
+      "km": 41.6,
       "stops": 30
     },
     {
