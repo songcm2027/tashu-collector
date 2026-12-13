@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-12 10:27 UTC",
-  "snapshot": "2026-12-12 14:37:35",
+  "updated": "2026-12-13 08:26 UTC",
+  "snapshot": "2026-12-13 06:55:22",
   "daytype": "weekend",
   "stations": 1376,
-  "available": 2453,
-  "empty": 671,
-  "empty_pct": 48.8,
-  "to_add": 1202,
+  "available": 2760,
+  "empty": 559,
+  "empty_pct": 40.6,
+  "to_add": 247,
   "short": [
     {
-      "name": "어은동 한빛아파트(126동 건너편)",
+      "name": "용전동 용전노인정",
       "have": 0,
-      "target": 20
+      "target": 4
     },
     {
-      "name": "태평동 유등마을(112동)",
+      "name": "죽동 대원칸타빌",
       "have": 0,
-      "target": 13
+      "target": 3
     },
     {
-      "name": "어은동 한빛아파트(126동 앞)",
-      "have": 1,
-      "target": 11
-    },
-    {
-      "name": "용두동 하늘채엘센트로",
-      "have": 4,
-      "target": 13
-    },
-    {
-      "name": "원신흥동 갑천1블럭 트리플시티 힐스테이트",
+      "name": "부사동 부사동매표소",
       "have": 0,
-      "target": 9
+      "target": 2
     },
     {
-      "name": "구성동 카이스트 다솜관",
+      "name": "봉산동 봉산휴먼시아2단지아파트 입구 건너편",
       "have": 0,
-      "target": 9
+      "target": 2
+    },
+    {
+      "name": "천동 휴먼시아 입구(201동)",
+      "have": 0,
+      "target": 2
+    },
+    {
+      "name": "갈마동 갈마육교(동산맨션)",
+      "have": 0,
+      "target": 2
     }
   ],
   "surplus": [
     {
-      "name": "구암동 구암역 3번출구",
-      "have": 31,
+      "name": "만년동 초원아파트105동 육교 밑",
+      "have": 27,
+      "target": 3
+    },
+    {
+      "name": "만년동 행정복지센터",
+      "have": 27,
       "target": 4
     },
     {
-      "name": "봉명동 사이언스타운",
+      "name": "장대동 장대공원 내 놀이터 옆",
       "have": 24,
       "target": 2
     },
     {
-      "name": "도룡동 성심당 DCC점",
-      "have": 20,
-      "target": 3
-    },
-    {
-      "name": "월평동 월평역 1번출구",
-      "have": 19,
-      "target": 3
-    },
-    {
-      "name": "봉명동 홈플러스 유성점",
-      "have": 19,
-      "target": 4
-    },
-    {
-      "name": "읍내동 대덕문화원",
-      "have": 15,
+      "name": "봉명동 유성한가족 요양병원 소공원",
+      "have": 22,
       "target": 1
+    },
+    {
+      "name": "봉명동 사이언스타운",
+      "have": 21,
+      "target": 1
+    },
+    {
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 22,
+      "target": 3
     }
   ],
   "route": {
-    "stops": 27,
-    "km": 26.1,
-    "delivered": 130,
-    "needed": 130
+    "stops": 18,
+    "km": 37.3,
+    "delivered": 33,
+    "needed": 33
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "13:00",
       "label": "early morning",
-      "bikes": 990,
+      "bikes": 993,
       "fill": [
         {
           "name": "봉명동 봉명스타원 1차",
@@ -137,7 +137,7 @@
         }
       ],
       "map": "route_13.html",
-      "km": 59.7,
+      "km": 60.0,
       "stops": 31
     }
   ]
