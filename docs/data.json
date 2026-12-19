@@ -1,175 +1,144 @@
 {
-  "updated": "2026-12-18 23:22 UTC",
-  "snapshot": "2026-12-18 21:22:25",
-  "daytype": "weekday",
+  "updated": "2026-12-19 22:49 UTC",
+  "snapshot": "2026-12-20 06:05:40",
+  "daytype": "weekend",
   "stations": 1377,
-  "available": 2366,
-  "empty": 651,
-  "empty_pct": 47.3,
-  "to_add": 1672,
+  "available": 2508,
+  "empty": 596,
+  "empty_pct": 43.3,
+  "to_add": 255,
   "short": [
     {
-      "name": "구성동 카이스트 정보전자동 (1410)",
+      "name": "봉명동 매드블럭",
+      "have": 0,
+      "target": 3
+    },
+    {
+      "name": "용전동 용전노인정",
       "have": 1,
-      "target": 66
+      "target": 4
     },
     {
-      "name": "둔산동 정부청사 입구(남문)",
+      "name": "월평동 하나로아파트 101동 앞",
       "have": 0,
-      "target": 43
+      "target": 3
     },
     {
-      "name": "구성동 카이스트 창의학습관",
-      "have": 1,
-      "target": 41
-    },
-    {
-      "name": "궁동 충남대학교 학생회관",
+      "name": "태평동 삼부프라자",
       "have": 0,
-      "target": 30
+      "target": 3
     },
     {
-      "name": "부사동 한화이글스파크",
+      "name": "월평동 갈마역 3번출구",
       "have": 0,
-      "target": 22
+      "target": 2
     },
     {
       "name": "중앙로역 3번출구",
-      "have": 0,
-      "target": 19
+      "have": 1,
+      "target": 3
     }
   ],
   "surplus": [
     {
-      "name": "용문동 둔산더샵엘리프 2단지(204동)",
-      "have": 32,
-      "target": 3
-    },
-    {
-      "name": "둔산동 샘머리아파트(209동)",
-      "have": 29,
-      "target": 4
-    },
-    {
       "name": "봉명동 사이언스타운",
-      "have": 22,
-      "target": 4
+      "have": 28,
+      "target": 1
     },
     {
       "name": "탄방동 e편한세상(109동)",
+      "have": 27,
+      "target": 1
+    },
+    {
+      "name": "용문동 둔산더샵엘리프 2단지(204동)",
+      "have": 26,
+      "target": 5
+    },
+    {
+      "name": "도룡동 엑스포과학공원",
+      "have": 22,
+      "target": 1
+    },
+    {
+      "name": "중리동 한밭캠퍼스빌오피스텔",
       "have": 21,
-      "target": 4
-    },
-    {
-      "name": "성남동 스마트뷰(110동)",
-      "have": 18,
-      "target": 3
-    },
-    {
-      "name": "변동 필통수입차부품 정류장",
-      "have": 16,
       "target": 2
+    },
+    {
+      "name": "구암동 구암역 1번출구 건너편",
+      "have": 19,
+      "target": 0
     }
   ],
   "route": {
-    "stops": 22,
-    "km": 37.1,
-    "delivered": 129,
-    "needed": 329
+    "stops": 19,
+    "km": 39.5,
+    "delivered": 34,
+    "needed": 34
   },
   "schedule": [
     {
       "time": "05:00",
-      "until": "10:00",
-      "label": "before morning peak",
-      "bikes": 1014,
+      "until": "13:00",
+      "label": "early morning",
+      "bikes": 973,
       "fill": [
         {
-          "name": "둔산동 정부청사 입구(남문)",
-          "q": 13
+          "name": "봉명동 봉명스타원 1차",
+          "q": 8
         },
         {
-          "name": "둔산동 세이브존",
-          "q": 7
-        },
-        {
-          "name": "어은동 유성구청",
+          "name": "둔산동 타임월드",
           "q": 6
         },
         {
-          "name": "유천동 서대전역 후문 출구",
+          "name": "갈마동 갈마역 2번출구",
           "q": 6
         },
         {
           "name": "구성동 카이스트 서쪽 쪽문",
           "q": 6
+        },
+        {
+          "name": "둔산동 하이마트",
+          "q": 5
         }
       ],
       "map": "route_05.html",
-      "km": 39.4,
-      "stops": 26
+      "km": 22.0,
+      "stops": 23
     },
     {
-      "time": "10:00",
-      "until": "14:00",
-      "label": "midday reset",
-      "bikes": 1328,
+      "time": "13:00",
+      "until": "24:00",
+      "label": "before evening peak",
+      "bikes": 1609,
       "fill": [
         {
           "name": "어은동 한빛아파트(126동 건너편)",
-          "q": 16
+          "q": 12
         },
         {
-          "name": "어은동 한빛아파트(126동 앞)",
-          "q": 15
-        },
-        {
-          "name": "태평동 유등마을(112동)",
-          "q": 14
-        },
-        {
-          "name": "어은동 한빛아파트(125동 건너편)",
-          "q": 14
+          "name": "도룡동 엑스포과학공원",
+          "q": 10
         },
         {
           "name": "어은동 어은치안센터 입구",
-          "q": 13
-        }
-      ],
-      "map": "route_10.html",
-      "km": 37.3,
-      "stops": 30
-    },
-    {
-      "time": "14:00",
-      "until": "24:00",
-      "label": "before evening peak",
-      "bikes": 1861,
-      "fill": [
+          "q": 10
+        },
         {
           "name": "부사동 한화이글스파크",
-          "q": 18
+          "q": 10
         },
         {
-          "name": "구성동 카이스트 서쪽 쪽문",
-          "q": 16
-        },
-        {
-          "name": "봉명동 봉명스타원 1차",
-          "q": 14
-        },
-        {
-          "name": "어은동 한빛아파트(126동 건너편)",
-          "q": 11
-        },
-        {
-          "name": "관평동 대덕비즈센터 남문 맞은편",
-          "q": 11
+          "name": "어은동 한빛아파트(125동 건너편)",
+          "q": 10
         }
       ],
-      "map": "route_14.html",
-      "km": 79.1,
-      "stops": 39
+      "map": "route_13.html",
+      "km": 59.6,
+      "stops": 32
     }
   ]
 }
