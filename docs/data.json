@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-20 23:04 UTC",
-  "snapshot": "2026-12-21 06:22:51",
+  "updated": "2026-12-22 02:03 UTC",
+  "snapshot": "2026-12-22 09:19:24",
   "daytype": "weekday",
   "stations": 1377,
-  "available": 2412,
-  "empty": 652,
-  "empty_pct": 47.3,
-  "to_add": 506,
+  "available": 2310,
+  "empty": 682,
+  "empty_pct": 49.5,
+  "to_add": 861,
   "short": [
     {
-      "name": "둔산동 샘머리아파트(209동)",
+      "name": "어은동 한빛아파트(126동 건너편)",
       "have": 0,
-      "target": 7
+      "target": 14
     },
     {
-      "name": "궁동 유성문화원",
-      "have": 0,
-      "target": 5
+      "name": "어은동 어은치안센터 입구",
+      "have": 1,
+      "target": 12
     },
     {
-      "name": "둔산동 수정타운아파트 상가",
+      "name": "어은동 한빛아파트(126동 앞)",
       "have": 0,
-      "target": 5
+      "target": 10
     },
     {
-      "name": "태평동 버드내초등학교",
-      "have": 0,
-      "target": 4
+      "name": "구성동 카이스트 다솜관",
+      "have": 5,
+      "target": 14
     },
     {
-      "name": "신흥동 SK뷰(106동)",
-      "have": 0,
-      "target": 4
+      "name": "어은동 유성구청",
+      "have": 1,
+      "target": 9
     },
     {
-      "name": "둔산동 국화아파트(501동)",
+      "name": "봉명동 봉명스타원 1차",
       "have": 0,
-      "target": 4
+      "target": 8
     }
   ],
   "surplus": [
     {
-      "name": "관평동 테크노타워",
-      "have": 30,
-      "target": 2
+      "name": "둔산동 정부청사 입구(남문)",
+      "have": 61,
+      "target": 9
     },
     {
-      "name": "용문동 둔산더샵엘리프 2단지(204동)",
-      "have": 33,
-      "target": 7
+      "name": "구성동 카이스트 정보전자동 (1410)",
+      "have": 27,
+      "target": 0
     },
     {
-      "name": "탄방동 e편한세상(109동)",
-      "have": 28,
-      "target": 3
-    },
-    {
-      "name": "도룡동 엑스포과학공원",
-      "have": 22,
+      "name": "가정동 화폐박물관",
+      "have": 21,
       "target": 1
     },
     {
-      "name": "구성동 카이스트 다솜관",
-      "have": 23,
+      "name": "궁동 충남대학교 학생회관",
+      "have": 20,
+      "target": 1
+    },
+    {
+      "name": "도룡동 엑스포과학공원",
+      "have": 18,
       "target": 2
     },
     {
-      "name": "중리동 한밭캠퍼스빌오피스텔",
-      "have": 21,
+      "name": "봉명동 투유아파트 1차",
+      "have": 18,
       "target": 2
     }
   ],
   "route": {
-    "stops": 21,
-    "km": 43.3,
-    "delivered": 57,
-    "needed": 57
+    "stops": 24,
+    "km": 25.5,
+    "delivered": 109,
+    "needed": 109
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1013,
+      "bikes": 1017,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -106,7 +106,7 @@
         }
       ],
       "map": "route_05.html",
-      "km": 39.4,
+      "km": 39.7,
       "stops": 26
     },
     {
@@ -144,7 +144,7 @@
       "time": "14:00",
       "until": "24:00",
       "label": "before evening peak",
-      "bikes": 1861,
+      "bikes": 1862,
       "fill": [
         {
           "name": "부사동 한화이글스파크",
