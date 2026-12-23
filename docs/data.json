@@ -1,81 +1,81 @@
 {
-  "updated": "2026-12-22 02:03 UTC",
-  "snapshot": "2026-12-22 09:19:24",
+  "updated": "2026-12-23 00:12 UTC",
+  "snapshot": "2026-12-23 07:56:02",
   "daytype": "weekday",
   "stations": 1377,
-  "available": 2310,
-  "empty": 682,
-  "empty_pct": 49.5,
-  "to_add": 861,
+  "available": 2283,
+  "empty": 663,
+  "empty_pct": 48.1,
+  "to_add": 1057,
   "short": [
     {
-      "name": "어은동 한빛아파트(126동 건너편)",
-      "have": 0,
-      "target": 14
-    },
-    {
-      "name": "어은동 어은치안센터 입구",
+      "name": "둔산동 수정타운아파트 상가",
       "have": 1,
-      "target": 12
-    },
-    {
-      "name": "어은동 한빛아파트(126동 앞)",
-      "have": 0,
-      "target": 10
-    },
-    {
-      "name": "구성동 카이스트 다솜관",
-      "have": 5,
-      "target": 14
-    },
-    {
-      "name": "어은동 유성구청",
-      "have": 1,
-      "target": 9
+      "target": 13
     },
     {
       "name": "봉명동 봉명스타원 1차",
+      "have": 4,
+      "target": 13
+    },
+    {
+      "name": "용두동 하늘채엘센트로",
+      "have": 3,
+      "target": 10
+    },
+    {
+      "name": "죽동 대원칸타빌",
       "have": 0,
-      "target": 8
+      "target": 7
+    },
+    {
+      "name": "태평동 삼부새롬아파트 101동앞",
+      "have": 1,
+      "target": 7
+    },
+    {
+      "name": "둔산동 정부청사역 4번출구",
+      "have": 0,
+      "target": 6
     }
   ],
   "surplus": [
     {
       "name": "둔산동 정부청사 입구(남문)",
-      "have": 61,
-      "target": 9
+      "have": 22,
+      "target": 0
     },
     {
-      "name": "구성동 카이스트 정보전자동 (1410)",
-      "have": 27,
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 21,
+      "target": 4
+    },
+    {
+      "name": "용문역 5번출구",
+      "have": 18,
+      "target": 2
+    },
+    {
+      "name": "정동 대전역(대한통운 건너편)",
+      "have": 18,
+      "target": 3
+    },
+    {
+      "name": "신일동 트루윈 입구",
+      "have": 13,
       "target": 0
     },
     {
       "name": "가정동 화폐박물관",
-      "have": 21,
+      "have": 14,
       "target": 1
-    },
-    {
-      "name": "궁동 충남대학교 학생회관",
-      "have": 20,
-      "target": 1
-    },
-    {
-      "name": "도룡동 엑스포과학공원",
-      "have": 18,
-      "target": 2
-    },
-    {
-      "name": "봉명동 투유아파트 1차",
-      "have": 18,
-      "target": 2
     }
   ],
   "route": {
-    "stops": 24,
-    "km": 25.5,
-    "delivered": 109,
-    "needed": 109
+    "stops": 25,
+    "km": 39.5,
+    "delivered": 94,
+    "needed": 94
   },
   "schedule": [
     {
@@ -137,14 +137,14 @@
         }
       ],
       "map": "route_10.html",
-      "km": 37.3,
+      "km": 40.0,
       "stops": 30
     },
     {
       "time": "14:00",
       "until": "24:00",
       "label": "before evening peak",
-      "bikes": 1862,
+      "bikes": 1861,
       "fill": [
         {
           "name": "부사동 한화이글스파크",
@@ -168,7 +168,7 @@
         }
       ],
       "map": "route_14.html",
-      "km": 79.1,
+      "km": 79.4,
       "stops": 39
     }
   ]
