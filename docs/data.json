@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-23 00:12 UTC",
-  "snapshot": "2026-12-23 07:56:02",
+  "updated": "2026-12-24 00:01 UTC",
+  "snapshot": "2026-12-24 07:47:30",
   "daytype": "weekday",
   "stations": 1377,
-  "available": 2283,
-  "empty": 663,
-  "empty_pct": 48.1,
-  "to_add": 1057,
+  "available": 2293,
+  "empty": 670,
+  "empty_pct": 48.7,
+  "to_add": 1014,
   "short": [
     {
       "name": "둔산동 수정타운아파트 상가",
-      "have": 1,
+      "have": 0,
       "target": 13
     },
     {
-      "name": "봉명동 봉명스타원 1차",
+      "name": "전민동 엑스포아파트 5단지 상가",
+      "have": 0,
+      "target": 9
+    },
+    {
+      "name": "내동 맑은아침아파트 121동 입구",
       "have": 4,
-      "target": 13
-    },
-    {
-      "name": "용두동 하늘채엘센트로",
-      "have": 3,
-      "target": 10
+      "target": 12
     },
     {
       "name": "죽동 대원칸타빌",
@@ -29,60 +29,60 @@
       "target": 7
     },
     {
-      "name": "태평동 삼부새롬아파트 101동앞",
-      "have": 1,
-      "target": 7
+      "name": "문화동 주공3단지아파트(302동)",
+      "have": 3,
+      "target": 10
     },
     {
-      "name": "둔산동 정부청사역 4번출구",
-      "have": 0,
-      "target": 6
+      "name": "월평동 다모아아파트 상가",
+      "have": 2,
+      "target": 8
     }
   ],
   "surplus": [
     {
-      "name": "둔산동 정부청사 입구(남문)",
-      "have": 22,
-      "target": 0
-    },
-    {
-      "name": "용문동 롯데백화점 뒤 우정어린이공원",
-      "have": 21,
-      "target": 4
-    },
-    {
-      "name": "용문역 5번출구",
-      "have": 18,
+      "name": "도룡동 성심당 DCC점",
+      "have": 33,
       "target": 2
     },
     {
-      "name": "정동 대전역(대한통운 건너편)",
-      "have": 18,
-      "target": 3
+      "name": "장대동 장대공원 내 놀이터 옆",
+      "have": 25,
+      "target": 6
     },
     {
-      "name": "신일동 트루윈 입구",
-      "have": 13,
+      "name": "용문역 5번출구",
+      "have": 19,
+      "target": 2
+    },
+    {
+      "name": "봉명동 유성온천역 1번출구",
+      "have": 17,
+      "target": 1
+    },
+    {
+      "name": "둔산동 정부청사 입구(남문)",
+      "have": 16,
       "target": 0
     },
     {
-      "name": "가정동 화폐박물관",
-      "have": 14,
-      "target": 1
+      "name": "오정동 오정농수산물시장(동대전농협)",
+      "have": 17,
+      "target": 2
     }
   ],
   "route": {
-    "stops": 25,
-    "km": 39.5,
-    "delivered": 94,
-    "needed": 94
+    "stops": 24,
+    "km": 44.1,
+    "delivered": 98,
+    "needed": 98
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1017,
+      "bikes": 1016,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -113,7 +113,7 @@
       "time": "10:00",
       "until": "14:00",
       "label": "midday reset",
-      "bikes": 1328,
+      "bikes": 1315,
       "fill": [
         {
           "name": "어은동 한빛아파트(126동 건너편)",
@@ -137,7 +137,7 @@
         }
       ],
       "map": "route_10.html",
-      "km": 40.0,
+      "km": 38.4,
       "stops": 30
     },
     {
@@ -168,7 +168,7 @@
         }
       ],
       "map": "route_14.html",
-      "km": 79.4,
+      "km": 81.0,
       "stops": 39
     }
   ]
