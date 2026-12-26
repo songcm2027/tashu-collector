@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-25 23:45 UTC",
-  "snapshot": "2026-12-26 07:41:09",
+  "updated": "2026-12-26 23:23 UTC",
+  "snapshot": "2026-12-27 06:37:52",
   "daytype": "weekend",
   "stations": 1377,
-  "available": 2443,
-  "empty": 616,
-  "empty_pct": 44.7,
-  "to_add": 402,
+  "available": 2337,
+  "empty": 629,
+  "empty_pct": 45.7,
+  "to_add": 323,
   "short": [
     {
-      "name": "만년동 한밭수목원(동원)",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "둔산동 샘머리아파트(209동)",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "용문동 둔산더샵엘리프 2단지(204동)",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "선화동 대전한신더휴리저브 1102동",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "가장동 래미안 210동 건너편(스타벅스 옆)",
-      "have": 1,
-      "target": 5
-    },
-    {
-      "name": "상대동 도안 5단지 트리풀시티(509동)",
+      "name": "탄방동 둔산자이아이파크 109동",
       "have": 0,
       "target": 3
+    },
+    {
+      "name": "월평동 하나로아파트 101동 앞",
+      "have": 0,
+      "target": 3
+    },
+    {
+      "name": "월평동 한아름아파트(108동)",
+      "have": 0,
+      "target": 2
+    },
+    {
+      "name": "용전동 용전노인정",
+      "have": 2,
+      "target": 4
+    },
+    {
+      "name": "월평동 다모아아파트 상가",
+      "have": 1,
+      "target": 3
+    },
+    {
+      "name": "유천동 새서울종합시장",
+      "have": 0,
+      "target": 2
     }
   ],
   "surplus": [
     {
       "name": "장대동 장대공원 내 놀이터 옆",
-      "have": 33,
-      "target": 4
+      "have": 32,
+      "target": 2
     },
     {
       "name": "도룡동 무역전시관입구(미래에너지움 앞)",
-      "have": 26,
-      "target": 2
-    },
-    {
-      "name": "읍내동 대덕문화원",
-      "have": 17,
-      "target": 0
-    },
-    {
-      "name": "오정동 대덕구청",
-      "have": 15,
-      "target": 0
-    },
-    {
-      "name": "태평동 버드내1단지아파트 입구",
-      "have": 18,
-      "target": 3
+      "have": 22,
+      "target": 1
     },
     {
       "name": "탄방동 1333 ",
-      "have": 17,
+      "have": 20,
       "target": 2
+    },
+    {
+      "name": "어은동 한빛아파트(126동 건너편)",
+      "have": 20,
+      "target": 2
+    },
+    {
+      "name": "가정동 스타빌플러스 (임시)",
+      "have": 16,
+      "target": 0
+    },
+    {
+      "name": "관평동 테크노타워",
+      "have": 16,
+      "target": 1
     }
   ],
   "route": {
-    "stops": 20,
-    "km": 20.7,
-    "delivered": 50,
-    "needed": 50
+    "stops": 19,
+    "km": 28.6,
+    "delivered": 32,
+    "needed": 32
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "13:00",
       "label": "early morning",
-      "bikes": 936,
+      "bikes": 937,
       "fill": [
         {
           "name": "봉명동 봉명스타원 1차",
@@ -113,11 +113,11 @@
       "time": "13:00",
       "until": "24:00",
       "label": "before evening peak",
-      "bikes": 1615,
+      "bikes": 1608,
       "fill": [
         {
           "name": "어은동 한빛아파트(126동 건너편)",
-          "q": 12
+          "q": 11
         },
         {
           "name": "도룡동 엑스포과학공원",
@@ -128,17 +128,17 @@
           "q": 10
         },
         {
-          "name": "부사동 한화이글스파크",
+          "name": "어은동 한빛아파트(125동 건너편)",
           "q": 10
         },
         {
-          "name": "어은동 한빛아파트(125동 건너편)",
-          "q": 10
+          "name": "도룡동 무역전시관입구(미래에너지움 앞)",
+          "q": 9
         }
       ],
       "map": "route_13.html",
-      "km": 61.0,
-      "stops": 30
+      "km": 62.8,
+      "stops": 32
     }
   ]
 }
