@@ -1,88 +1,88 @@
 {
-  "updated": "2026-12-29 02:49 UTC",
-  "snapshot": "2026-12-29 10:40:39",
+  "updated": "2026-12-30 01:12 UTC",
+  "snapshot": "2026-12-30 08:21:05",
   "daytype": "weekday",
   "stations": 1377,
-  "available": 2198,
+  "available": 2180,
   "empty": 691,
   "empty_pct": 50.2,
-  "to_add": 708,
+  "to_add": 1364,
   "short": [
     {
-      "name": "구성동 카이스트 다솜관",
-      "have": 0,
-      "target": 8
-    },
-    {
-      "name": "전민동 엑스포아파트 5단지 상가",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "월평동 하나로아파트 101동 앞",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "봉명동 유성온천역 4번출구",
-      "have": 0,
-      "target": 4
-    },
-    {
-      "name": "둔산동 샘머리아파트(209동)",
-      "have": 0,
-      "target": 4
-    },
-    {
       "name": "어은동 한빛아파트(126동 건너편)",
+      "have": 11,
+      "target": 25
+    },
+    {
+      "name": "태평동 유등마을(112동)",
       "have": 0,
-      "target": 4
+      "target": 12
+    },
+    {
+      "name": "신성동 대림두레(101동)",
+      "have": 1,
+      "target": 13
+    },
+    {
+      "name": "목상동 다사랑아파트 104동",
+      "have": 2,
+      "target": 12
+    },
+    {
+      "name": "내동 맑은아침아파트 121동 입구",
+      "have": 2,
+      "target": 12
+    },
+    {
+      "name": "탄방동 e편한세상(102동)",
+      "have": 0,
+      "target": 9
     }
   ],
   "surplus": [
     {
       "name": "둔산동 정부청사 입구(남문)",
-      "have": 56,
-      "target": 13
+      "have": 21,
+      "target": 0
     },
     {
-      "name": "구성동 카이스트 정보전자동 (1410)",
-      "have": 35,
-      "target": 2
-    },
-    {
-      "name": "궁동 충남대학교 학생회관",
-      "have": 27,
+      "name": "용문동 롯데백화점 뒤 우정어린이공원",
+      "have": 20,
       "target": 5
     },
     {
-      "name": "구성동 보건환경연구원 정류장(기상청방면)",
+      "name": "도룡동 성심당 DCC점",
       "have": 16,
+      "target": 2
+    },
+    {
+      "name": "둔산동 가람아파트 상가",
+      "have": 24,
+      "target": 11
+    },
+    {
+      "name": "도룡동 대전컨벤션센터",
+      "have": 13,
       "target": 1
     },
     {
-      "name": "용두동 하늘채엘센트로",
-      "have": 18,
-      "target": 3
-    },
-    {
-      "name": "오정동 대덕구청",
-      "have": 16,
-      "target": 1
+      "name": "가장동 래미안 210동 건너편(스타벅스 옆)",
+      "have": 21,
+      "target": 10
     }
   ],
   "route": {
-    "stops": 21,
-    "km": 27.5,
-    "delivered": 56,
-    "needed": 56
+    "stops": 30,
+    "km": 47.1,
+    "delivered": 133,
+    "needed": 133
   },
   "schedule": [
     {
       "time": "05:00",
       "until": "10:00",
       "label": "before morning peak",
-      "bikes": 1018,
+      "bikes": 1019,
       "fill": [
         {
           "name": "둔산동 정부청사 입구(남문)",
@@ -137,14 +137,14 @@
         }
       ],
       "map": "route_10.html",
-      "km": 44.7,
+      "km": 46.0,
       "stops": 31
     },
     {
       "time": "14:00",
       "until": "24:00",
       "label": "before evening peak",
-      "bikes": 1853,
+      "bikes": 1851,
       "fill": [
         {
           "name": "부사동 한화이글스파크",
@@ -164,12 +164,12 @@
         },
         {
           "name": "어은동 한빛아파트(126동 건너편)",
-          "q": 11
+          "q": 10
         }
       ],
       "map": "route_14.html",
-      "km": 76.9,
-      "stops": 39
+      "km": 78.2,
+      "stops": 38
     }
   ]
 }
